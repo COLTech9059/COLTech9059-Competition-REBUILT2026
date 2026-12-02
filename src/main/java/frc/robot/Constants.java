@@ -276,8 +276,8 @@ public final class Constants {
   /** Drive Base Constants ************************************************* */
   public static final class DrivebaseConstants {
 
-    public static final double maxSpeedMultiplier = 0.8;
-    public static final double minSpeedMultiplier = 0.3;
+    public static final double maxSpeedMultiplier = 0.6;
+    public static final double minSpeedMultiplier = 0.2;
     public static final double speedIncrement = 0.1;
 
     // Theoretical free speed (m/s) at 12v applied output;
@@ -290,7 +290,8 @@ public final class Constants {
 
     // Maximum chassis accelerations desired for robot motion  -- metric / radians
     // TODO: Compute the maximum linear acceleration given the PHYSICS of the ROBOT!
-    public static final double kMaxLinearAccel = 8.0; // m/s/s
+    public static final double kMaxLinearAccel =
+        5.5; // 8.0; m/s/s TODO: test this linear acceleration value
     public static final double kMaxAngularAccel = Degrees.of(720).in(Radians);
 
     // For Profiled PID Motion, these are the rotational PID Constants:

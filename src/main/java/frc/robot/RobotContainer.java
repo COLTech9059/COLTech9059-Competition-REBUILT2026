@@ -364,7 +364,9 @@ public class RobotContainer {
             m_drivebase,
             () -> driveStickY.value() * invertX,
             () -> driveStickX.value() * invertY,
-            () -> VisionHelpers.getRotationPower(m_drivebase, turnStickX.value() * invertTheta)));
+            () ->
+                VisionHelpers.getRotationPower(
+                    m_drivebase, turnStickX.value() * invertTheta * 0.5)));
 
     // m_drivebase.setDefaultCommand(
     //     DriveCommands.fieldRelativeDrive(

@@ -122,7 +122,8 @@ public class SwerveConstants {
         kDriveInertia = TunerConstants.FrontLeft.DriveInertia;
         kSteerFrictionVoltage = 0.0;
         kDriveFrictionVoltage = 0.1;
-        kSteerCurrentLimit = 40.0; // Example from CTRE documentation
+        kSteerCurrentLimit =
+            40.0; // Example from CTRE documentation ; TODO: Test these current limits
         kDriveCurrentLimit = 120.0; // Example from CTRE documentation
         kDriveSlipCurrent = TunerConstants.FrontLeft.SlipCurrent;
         // Front Left
