@@ -569,7 +569,7 @@ public final class Constants {
             new Rotation3d(0.0, 0.0, -Math.PI / 2));
     public static Transform3d robotToCamera2 = // Center Camera
         new Transform3d(
-            Inches.of(2.179), // -2.179?s
+            Inches.of(2.179), // -2.179?
             Inches.of(0.0),
             Inches.of(23.396),
             new Rotation3d(0.0, -Math.PI / 12, 0));

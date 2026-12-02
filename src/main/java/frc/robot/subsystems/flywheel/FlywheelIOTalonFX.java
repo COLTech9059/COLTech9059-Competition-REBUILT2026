@@ -150,11 +150,11 @@ public class FlywheelIOTalonFX implements FlywheelIO {
   @Override
   public void updateInputs(FlywheelIOInputs inputs) {
     BaseStatusSignal.refreshAll(
-        leaderPosition, 
-        leaderVelocity, 
-        leaderAppliedVolts, 
-        leaderCurrent, 
-        followerCurrent, 
+        leaderPosition,
+        leaderVelocity,
+        leaderAppliedVolts,
+        leaderCurrent,
+        followerCurrent,
         leaderVoltage,
         followerVoltage,
         secondaryLeftVoltage,
